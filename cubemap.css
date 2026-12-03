@@ -8,7 +8,7 @@
   transform-origin: 50vmax 50vmax;
   transform-style: preserve-3d;
   translate: calc(50cqw - 50vmax) calc(50cqh - 50vmax) 100vmax;
-  scale: calc(1cqmax / 1vmax);
+  scale: calc(hypot(1cqw, 1cqh) / 1vmax);
 
   * {
     position: absolute;
